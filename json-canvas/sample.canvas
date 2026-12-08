@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    { "id": "g", "type": "group", "x": -40, "y": -40, "width": 760, "height": 360, "label": "My board" },
+    { "id": "1", "type": "text", "x": 0, "y": 0, "width": 260, "height": 140, "color": "4", "text": "# Plan\n- step one\n- step two\nmade with **JSON Canvas**" },
+    { "id": "2", "type": "link", "x": 420, "y": 0, "width": 280, "height": 110, "url": "https://jsoncanvas.org" },
+    { "id": "3", "type": "text", "x": 200, "y": 220, "width": 300, "height": 80, "color": "6", "text": "render + export, all in your browser" }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "1", "toNode": "2", "toEnd": "arrow", "label": "spec" },
+    { "id": "e2", "fromNode": "1", "fromSide": "bottom", "toNode": "3", "toSide": "left", "toEnd": "arrow" }
+  ]
+}
