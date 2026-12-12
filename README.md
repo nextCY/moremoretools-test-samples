@@ -53,6 +53,20 @@ Test decoding and lossless PNG vs. JPG/WebP export locally in the **[JXL Viewer]
 
 Open and export this board to 1×/2× PNG or editable SVG locally in the **[JSON Canvas Viewer](https://moremoretools.com/json-canvas-viewer/)**, or see the **[JSON Canvas 1.0 schema & repair guide](https://moremoretools.com/blog/what-is-a-json-canvas-file/)**.
 
+> **Standalone SVG CLI & Library:** Looking for a zero-dependency Node/TypeScript renderer for `.canvas` files? See **[nextCY/jsoncanvas-to-svg](https://github.com/nextCY/jsoncanvas-to-svg)**.
+
+---
+
+## 4. Carpentry Layout Reference Cases (Imperial & Metric)
+
+Deterministic reference inputs for verifying zero-drift cumulative `0`-origin tape marks and cut lists across our three browser layout calculators (available in 11 languages including English, [简体中文](https://moremoretools.com/zh/), [繁體中文](https://moremoretools.com/zh-tw/), [日本語](https://moremoretools.com/ja/), [한국어](https://moremoretools.com/ko/), [Deutsch](https://moremoretools.com/de/), [Français](https://moremoretools.com/fr/), [Español](https://moremoretools.com/es/), and [Português](https://moremoretools.com/pt/)):
+
+| Calculator | Worked Imperial Case | Worked Metric Case | Expected Output |
+| --- | --- | --- | --- |
+| **[Board & Batten Calculator](https://moremoretools.com/board-and-batten-calculator/)** | `144 in` wall, `3 1/2 in` battens, `8` battens | `3600 mm` wall, `90 mm` battens, `8` battens | `16 9/16″` (`411.4 mm`) clear gap across 7 openings |
+| **[Wainscoting & Picture Frame Calculator](https://moremoretools.com/wainscoting-calculator/)** | `144 × 36 in` wall, `3 1/2 in` stiles, `5 1/2 in` bottom rail, `4` panels | `3600 × 900 mm` wall, `90 mm` stiles, `140 mm` bottom rail, `4` panels | `31 5/8 × 27″` (`787.5 × 670 mm`) panel openings + cut list |
+| **[Stair Stringer Calculator](https://moremoretools.com/stair-stringer-calculator/)** | `54 in` rise, `10 1/2 in` run, `1 1/2 in` tread, `7 3/4 in` max riser | `1350 mm` rise, `270 mm` run, `40 mm` tread, `195 mm` max riser | `7` risers @ `7 11/16″` (`192.9 mm`), bottom cut `6 3/16″` (`152.9 mm`) |
+
 ---
 
 ## License
